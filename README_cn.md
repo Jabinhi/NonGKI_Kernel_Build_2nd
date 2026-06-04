@@ -76,7 +76,7 @@
         - [RexxSU](https://github.com/RexxSU/KernelSU) - @midori01
     - [SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) - @ShirkNeko
         - [BakaSU](https://github.com/Baka-SU/BakaSU) - @BakaSU Development
-            - [ReSukiSU_CI](https://github.com/cctv18/ReSukiSU_CI) - @cctv18
+            - [BakaSU_CI](https://github.com/Rgxaa/BakaSU_CI/releases) - @Rgxaa
     - [Next](https://github.com/KernelSU-Next/KernelSU-Next) - @rifsxd
 - [SUSFS](https://gitlab.com/simonpunk/susfs4ksu) - @simonpunk
 - [Re:Kernel](https://github.com/Sakion-Team/Re-Kernel) - @Sakion-Team
